@@ -16,15 +16,6 @@ Evaluation      LLM-as-judge, golden datasets, offline benchmarks, cross-model c
 Infrastructure  Prompt caching, embedding deduplication, async workers, production observability
 ```
 
-## Selected research & experiments
-
-| Project                                                                              | Focus                                                                    |
-| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
-| [neo-deep-agent-lab](https://github.com/Shumatsurontek/neo-deep-agent-lab)           | Deep agent SQL lab with serverless deployment on Modal                   |
-| [neo-neo-sn62](https://github.com/Shumatsurontek/neo-neo-sn62)                       | Bittensor SN62 mining and validation for decentralized AI systems        |
-| [steering-research](https://github.com/Shumatsurontek/steering-research)             | Research on activation steering in instruction-tuned language models     |
-| [Gptq-Babai-Quantization](https://github.com/Shumatsurontek/Gptq-Babai-Quantization) | Visualization of GPTQ and Babai lattice reduction for model quantization |
-| [sparse-moe-torch](https://github.com/Shumatsurontek/sparse-moe-torch)               | Sparse Mixture-of-Experts routing and load-balancing experiments         |
 
 ## Technical interests
 
