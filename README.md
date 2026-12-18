@@ -33,4 +33,4 @@ Infrastructure  Prompt caching, embedding deduplication, async workers, producti
 
 ---
 
-*Paris, France*
+*Paris*
